@@ -1526,3 +1526,38 @@ button.btn-primary { border: 0; }
   .site-row { grid-template-columns: 1fr; gap: 0.25rem; padding: 0.7rem 0; }
   .star-label svg { width: 36px; height: 36px; }
 }
+/* Compact social cards */
+.social-card.compact-card {
+  padding: 12px;
+  min-height: 0;
+  height: auto;
+  gap: 5px;
+  box-sizing: border-box;
+}
+
+.social-card.compact-card .social-top {
+  margin-bottom: 3px;
+}
+
+.social-card.compact-card .social-logo {
+  width: 28px;
+  height: 28px;
+}
+
+.social-card.compact-card .social-title {
+  font-size: 16px;
+}
+
+.social-card.compact-card .social-name {
+  font-size: 12px;
+}
+
+.social-card.compact-card .social-desc {
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.social-card.compact-card .social-btn {
+  display: none;
+                   }
