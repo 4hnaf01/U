@@ -434,7 +434,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const aiSend = document.getElementById("aiSend");
   const aiMessages = document.getElementById("aiMessages");
   // Paste your deployed Cloudflare Worker URL here.
-  const AI_API_URL = "PASTE_YOUR_CLOUDFLARE_WORKER_URL_HERE";
+  const AI_API_URL = "https://ahnaf-ai.asadahnaf123.workers.dev";
   const aiHistory = [];
 
   function setAiOpen(open) {
